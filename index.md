@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/ardtufekci) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · arda.tufekci@bahcesehir.edu.tr
+📫 [GitHub](https://github.com/ardtufekci) ·  arda.tufekci@bahcesehir.edu.tr
 
 ---
 
